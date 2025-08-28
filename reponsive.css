@@ -807,13 +807,10 @@
   .nav-menu li button {
     color: #Fff;
     text-decoration: none;
-    font-size: 0.7rem;
+    font-size: 0.6rem;
     font-weight: 500;
     font-family: 'prestendardR';
-    /* border: none;
-    background-color: none; */
   }
-
 
   .intro-section .title {
     font-size: 3rem;
