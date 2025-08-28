@@ -454,8 +454,19 @@
   }
 
   .bottom-text {
-    font-size: 1.3rem;
+    font-size: 1.2rem;
     padding-top: 30px;
+    font-family: 'bookkmjL';
+    text-align: center;
+    flex-direction: row;
+    font-size: 1.3rem;
+    padding-top: 40px;
+    line-height: 1.3;
+    color: var(--main-color);
+    font-weight: 600;
+    opacity: 0;
+    transform: translateY(25px);
+    transition: opacity 0.5s ease, transform 0.5s ease;
   }
 
   .info-grid {
@@ -840,6 +851,18 @@
 
   .bottom-text {
     font-size: 0.9rem;
+    font-family: 'bookkmjL';
+    padding-top: 30px;
+    padding-right: 20px;
+    text-align: center;
+    flex-direction: row;
+    padding-top: 40px;
+    line-height: 1.3;
+    color: var(--main-color);
+    font-weight: 600;
+    opacity: 0;
+    transform: translateY(25px);
+    transition: opacity 0.5s ease, transform 0.5s ease;
   }
 
   /* 세번째 키워드 */
